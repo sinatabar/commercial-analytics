@@ -1,0 +1,756 @@
+{
+  "synthetic": true,
+  "seed": 20261217,
+  "train_n": 80000,
+  "test_n": 40000,
+  "horizon_days": 30,
+  "margin_control": 18.0,
+  "margin_offer": 13.0,
+  "offer_cost": 5.0,
+  "default_coverage": 0.5329,
+  "policies": {
+    "none": {
+      "rule": "No offer",
+      "targeted": 0,
+      "fraction": 0.0,
+      "mean_eur": 3.349961441914209,
+      "delta_eur": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ]
+    },
+    "blanket": {
+      "rule": "Offer to every eligible buyer",
+      "targeted": 40000,
+      "fraction": 1.0,
+      "mean_eur": 3.470347259593025,
+      "delta_eur": 0.12038581767881644,
+      "ci95": [
+        0.0028001559291794126,
+        0.23797147942845348
+      ]
+    },
+    "propensity": {
+      "rule": "Rank by predicted repeat purchase without offer",
+      "targeted": 21281,
+      "fraction": 0.532025,
+      "mean_eur": 3.2193797177601695,
+      "delta_eur": -0.13058172415403907,
+      "ci95": [
+        -0.23129501670446417,
+        -0.02986843160361395
+      ]
+    },
+    "net": {
+      "rule": "Offer if 13 p1 - 18 p0 > 0",
+      "targeted": 21456,
+      "fraction": 0.5364,
+      "mean_eur": 4.051003114443688,
+      "delta_eur": 0.7010416725294791,
+      "ci95": [
+        0.6204770035942275,
+        0.7816063414647307
+      ]
+    }
+  },
+  "net_vs_propensity": {
+    "delta_eur": 0.8316233966835181,
+    "ci95": [
+      0.7381539837638784,
+      0.9250928096031579
+    ]
+  },
+  "curve": [
+    {
+      "coverage": 0.0,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 0,
+        "fraction": 0.0,
+        "mean_eur": 3.349961441914209,
+        "delta_eur": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 0,
+        "fraction": 0.0,
+        "mean_eur": 3.349961441914209,
+        "delta_eur": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "coverage": 0.05,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 2018,
+        "fraction": 0.05045,
+        "mean_eur": 3.180534975597614,
+        "delta_eur": -0.169426466316595,
+        "ci95": [
+          -0.20427068934332596,
+          -0.13458224328986404
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 2067,
+        "fraction": 0.051675,
+        "mean_eur": 3.5313696273103865,
+        "delta_eur": 0.18140818539617767,
+        "ci95": [
+          0.1522662136245469,
+          0.21055015716780845
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.3508346517127726,
+        "ci95": [
+          0.30547529963585685,
+          0.3961940037896884
+        ]
+      }
+    },
+    {
+      "coverage": 0.1,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 3990,
+        "fraction": 0.09975,
+        "mean_eur": 3.1059790384016366,
+        "delta_eur": -0.243982403512572,
+        "ci95": [
+          -0.29277569641791806,
+          -0.19518911060722594
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 4029,
+        "fraction": 0.100725,
+        "mean_eur": 3.6488716396527465,
+        "delta_eur": 0.298910197738538,
+        "ci95": [
+          0.2586343400073824,
+          0.3391860554696936
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.5428926012511099,
+        "ci95": [
+          0.4797346869112986,
+          0.6060505155909213
+        ]
+      }
+    },
+    {
+      "coverage": 0.15,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 5963,
+        "fraction": 0.149075,
+        "mean_eur": 3.057725690546356,
+        "delta_eur": -0.29223575136785307,
+        "ci95": [
+          -0.3514091259837459,
+          -0.23306237675196023
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 6057,
+        "fraction": 0.151425,
+        "mean_eur": 3.752285027600727,
+        "delta_eur": 0.4023235856865193,
+        "ci95": [
+          0.3535906222217789,
+          0.45105654915125976
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.6945593370543722,
+        "ci95": [
+          0.6189067784346077,
+          0.7702118956741367
+        ]
+      }
+    },
+    {
+      "coverage": 0.2,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 7940,
+        "fraction": 0.1985,
+        "mean_eur": 3.0477945706183935,
+        "delta_eur": -0.302166871295815,
+        "ci95": [
+          -0.3694947823121879,
+          -0.23483896027944207
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 7999,
+        "fraction": 0.199975,
+        "mean_eur": 3.8204975965211596,
+        "delta_eur": 0.47053615460695075,
+        "ci95": [
+          0.41541997026556327,
+          0.5256523389483383
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.7727030259027657,
+        "ci95": [
+          0.6896745588621277,
+          0.8557314929434038
+        ]
+      }
+    },
+    {
+      "coverage": 0.25,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 9965,
+        "fraction": 0.249125,
+        "mean_eur": 3.0210072400924206,
+        "delta_eur": -0.3289542018217881,
+        "ci95": [
+          -0.40331579066007306,
+          -0.2545926129835031
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 9911,
+        "fraction": 0.247775,
+        "mean_eur": 3.873995265713257,
+        "delta_eur": 0.5240338237990488,
+        "ci95": [
+          0.4641991759222132,
+          0.5838684716758844
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.852988025620837,
+        "ci95": [
+          0.7633944706563667,
+          0.9425815805853073
+        ]
+      }
+    },
+    {
+      "coverage": 0.3,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 11908,
+        "fraction": 0.2977,
+        "mean_eur": 3.03214550656623,
+        "delta_eur": -0.31781593534797825,
+        "ci95": [
+          -0.39794818466622484,
+          -0.23768368602973164
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 11896,
+        "fraction": 0.2974,
+        "mean_eur": 3.9302655476577786,
+        "delta_eur": 0.5803041057435697,
+        "ci95": [
+          0.5146878290578379,
+          0.6459203824293015
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.8981200410915481,
+        "ci95": [
+          0.8042218433653411,
+          0.9920182388177551
+        ]
+      }
+    },
+    {
+      "coverage": 0.35,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 13926,
+        "fraction": 0.34815,
+        "mean_eur": 3.0418670059811137,
+        "delta_eur": -0.3080944359330946,
+        "ci95": [
+          -0.39341708296432737,
+          -0.22277178890186183
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 13895,
+        "fraction": 0.347375,
+        "mean_eur": 3.989526288000809,
+        "delta_eur": 0.6395648460866008,
+        "ci95": [
+          0.5703735167720109,
+          0.7087561754011907
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.9476592820196954,
+        "ci95": [
+          0.8514501598287807,
+          1.0438684042106101
+        ]
+      }
+    },
+    {
+      "coverage": 0.4,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 15874,
+        "fraction": 0.39685,
+        "mean_eur": 3.0860160801381067,
+        "delta_eur": -0.26394536177610206,
+        "ci95": [
+          -0.35390885919342663,
+          -0.1739818643587775
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 15973,
+        "fraction": 0.399325,
+        "mean_eur": 4.016979835486968,
+        "delta_eur": 0.6670183935727592,
+        "ci95": [
+          0.5949185806015654,
+          0.7391182065439529
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.9309637553488613,
+        "ci95": [
+          0.8355064460592813,
+          1.0264210646384413
+        ]
+      }
+    },
+    {
+      "coverage": 0.45,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 17902,
+        "fraction": 0.44755,
+        "mean_eur": 3.1114877830589895,
+        "delta_eur": -0.23847365885521876,
+        "ci95": [
+          -0.3326448819195003,
+          -0.1443024357909372
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 18010,
+        "fraction": 0.45025,
+        "mean_eur": 4.01146271834741,
+        "delta_eur": 0.6615012764332018,
+        "ci95": [
+          0.5852241153137558,
+          0.7377784375526477
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.8999749352884207,
+        "ci95": [
+          0.7996923679260118,
+          1.0002575026508294
+        ]
+      }
+    },
+    {
+      "coverage": 0.5,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 19987,
+        "fraction": 0.499675,
+        "mean_eur": 3.1904517227491893,
+        "delta_eur": -0.15950971916501946,
+        "ci95": [
+          -0.2578289169962299,
+          -0.06119052133380906
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 20056,
+        "fraction": 0.5014,
+        "mean_eur": 4.029638602859058,
+        "delta_eur": 0.6796771609448502,
+        "ci95": [
+          0.6009024347257464,
+          0.758451887163954
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.8391868801098697,
+        "ci95": [
+          0.7422772973630722,
+          0.9360964628566673
+        ]
+      }
+    },
+    {
+      "coverage": 0.55,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 21940,
+        "fraction": 0.5485,
+        "mean_eur": 3.232805604646484,
+        "delta_eur": -0.11715583726772438,
+        "ci95": [
+          -0.21902404756146976,
+          -0.015287626973979021
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 22132,
+        "fraction": 0.5533,
+        "mean_eur": 4.053339053087351,
+        "delta_eur": 0.7033776111731427,
+        "ci95": [
+          0.6216806130706027,
+          0.7850746092756826
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.820533448440867,
+        "ci95": [
+          0.7291787388060454,
+          0.9118881580756885
+        ]
+      }
+    },
+    {
+      "coverage": 0.6,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 23873,
+        "fraction": 0.596825,
+        "mean_eur": 3.205905849255388,
+        "delta_eur": -0.14405559265882062,
+        "ci95": [
+          -0.24875214599605566,
+          -0.03935903932158556
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 24225,
+        "fraction": 0.605625,
+        "mean_eur": 4.015026862954728,
+        "delta_eur": 0.6650654210405197,
+        "ci95": [
+          0.5811582005619517,
+          0.7489726415190877
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.8091210136993402,
+        "ci95": [
+          0.7161611160228708,
+          0.9020809113758096
+        ]
+      }
+    },
+    {
+      "coverage": 0.65,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 25903,
+        "fraction": 0.647575,
+        "mean_eur": 3.3161898127301668,
+        "delta_eur": -0.03377162918404123,
+        "ci95": [
+          -0.14152116435771595,
+          0.0739779059896335
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 26142,
+        "fraction": 0.65355,
+        "mean_eur": 3.9807463557798415,
+        "delta_eur": 0.6307849138656328,
+        "ci95": [
+          0.5448245289321851,
+          0.7167452987990806
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.664556543049674,
+        "ci95": [
+          0.5723800593322368,
+          0.7567330267671113
+        ]
+      }
+    },
+    {
+      "coverage": 0.7,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 27900,
+        "fraction": 0.6975,
+        "mean_eur": 3.3884980438007246,
+        "delta_eur": 0.03853660188651576,
+        "ci95": [
+          -0.07175178150475456,
+          0.14882498527778606
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 28140,
+        "fraction": 0.7035,
+        "mean_eur": 3.9475016396975304,
+        "delta_eur": 0.597540197783322,
+        "ci95": [
+          0.5076614069087169,
+          0.6874189886579272
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.5590035958968063,
+        "ci95": [
+          0.4736367963705652,
+          0.6443703954230473
+        ]
+      }
+    },
+    {
+      "coverage": 0.75,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 29945,
+        "fraction": 0.748625,
+        "mean_eur": 3.430086444767637,
+        "delta_eur": 0.08012500285342848,
+        "ci95": [
+          -0.03229419902661934,
+          0.1925442047334763
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 30095,
+        "fraction": 0.752375,
+        "mean_eur": 3.935036547696798,
+        "delta_eur": 0.5850751057825891,
+        "ci95": [
+          0.491672815026737,
+          0.6784773965384413
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.5049501029291606,
+        "ci95": [
+          0.4259848246418977,
+          0.5839153812164236
+        ]
+      }
+    },
+    {
+      "coverage": 0.8,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 31886,
+        "fraction": 0.79715,
+        "mean_eur": 3.435064636576215,
+        "delta_eur": 0.08510319466200672,
+        "ci95": [
+          -0.029072898586296678,
+          0.19927928791031013
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 32022,
+        "fraction": 0.80055,
+        "mean_eur": 3.916215620514068,
+        "delta_eur": 0.566254178599859,
+        "ci95": [
+          0.4688706045005052,
+          0.6636377526992129
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.4811509839378523,
+        "ci95": [
+          0.40986216838857314,
+          0.5524397994871314
+        ]
+      }
+    },
+    {
+      "coverage": 0.85,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 33935,
+        "fraction": 0.848375,
+        "mean_eur": 3.4455235561782165,
+        "delta_eur": 0.09556211426400854,
+        "ci95": [
+          -0.019839712753267333,
+          0.21096394128128443
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 33971,
+        "fraction": 0.849275,
+        "mean_eur": 3.8649657060961182,
+        "delta_eur": 0.51500426418191,
+        "ci95": [
+          0.41315002929478356,
+          0.6168584990690366
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.4194421499179014,
+        "ci95": [
+          0.35682867744394575,
+          0.48205562239185706
+        ]
+      }
+    },
+    {
+      "coverage": 0.9,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 35842,
+        "fraction": 0.89605,
+        "mean_eur": 3.4790716151577015,
+        "delta_eur": 0.12911017324349308,
+        "ci95": [
+          0.012494273963831404,
+          0.24572607252315476
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 35987,
+        "fraction": 0.899675,
+        "mean_eur": 3.7934836856153122,
+        "delta_eur": 0.4435222437011037,
+        "ci95": [
+          0.33666409046616447,
+          0.5503803969360429
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.31441207045761066,
+        "ci95": [
+          0.2633470165948605,
+          0.36547712432036084
+        ]
+      }
+    },
+    {
+      "coverage": 0.95,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 37960,
+        "fraction": 0.949,
+        "mean_eur": 3.463736388287752,
+        "delta_eur": 0.11377494637354339,
+        "ci95": [
+          -0.0033876254705285658,
+          0.23093751821761535
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 37952,
+        "fraction": 0.9488,
+        "mean_eur": 3.664365859201814,
+        "delta_eur": 0.3144044172876053,
+        "ci95": [
+          0.20229314775532792,
+          0.4265156868198827
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.20062947091406194,
+        "ci95": [
+          0.1639558835984533,
+          0.23730305822967057
+        ]
+      }
+    },
+    {
+      "coverage": 1.0,
+      "propensity": {
+        "rule": "Rank by predicted repeat purchase without offer",
+        "targeted": 40000,
+        "fraction": 1.0,
+        "mean_eur": 3.470347259593025,
+        "delta_eur": 0.12038581767881644,
+        "ci95": [
+          0.0028001559291794126,
+          0.23797147942845348
+        ]
+      },
+      "net": {
+        "rule": "Rank by predicted incremental contribution",
+        "targeted": 40000,
+        "fraction": 1.0,
+        "mean_eur": 3.470347259593025,
+        "delta_eur": 0.12038581767881644,
+        "ci95": [
+          0.0028001559291794126,
+          0.23797147942845348
+        ]
+      },
+      "net_vs_propensity": {
+        "delta_eur": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ],
+  "diagnostics": {
+    "control": {
+      "train_n": 39987,
+      "test_n": 19856,
+      "observed_rate": 0.18694601128122482,
+      "predicted_rate": 0.19179544619947925,
+      "brier": 0.13111829637992709,
+      "constant_brier": 0.15202389209723888
+    },
+    "offer": {
+      "train_n": 40013,
+      "test_n": 20144,
+      "observed_rate": 0.2664316918189039,
+      "predicted_rate": 0.26454075579222586,
+      "brier": 0.16736595140852442,
+      "constant_brier": 0.1954470399026675
+    }
+  }
+}

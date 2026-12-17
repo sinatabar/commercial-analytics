@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sina Tabar | Commercial analytics</title>
+<style>
+*{box-sizing:border-box}body{--ink:#132e35;--p:#086859;--muted:#485f66;--paper:#f7f8f6;--line:#cbd6d3;--tint:#e2f0eb;--alt:#ac512b;background:var(--paper);color:var(--ink);font:16px/1.53 "Avenir Next",Arial,sans-serif;font-variant-numeric:tabular-nums;margin:0}
+body.warm{--p:#8b3f2a;--tint:#f5e8dc;--alt:#0b7567;--paper:#faf8f5;--line:#dfd3c7}
+main{width:min(1160px,93%);margin:auto}header,nav,.across,.numbers,.key{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{padding:21px 0;border-bottom:1px solid var(--line)}.name{font:24px Georgia,serif}.sub{color:var(--muted);font-size:14px}.k{font-size:12px;font-weight:700;letter-spacing:1.55px;text-transform:uppercase;color:var(--p)}
+button{font:inherit;font-weight:600;font-size:14px;color:var(--ink);background:none;border:1px solid var(--line);border-radius:5px;padding:8px 15px;cursor:pointer}button[aria-pressed=true]{color:white;background:var(--p);border-color:var(--p)}button:hover{border-color:var(--p)}button:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #0293bd;outline-offset:3px}
+h1,h2,h3,p{margin:0}h1{font:clamp(29px,3.8vw,48px)/1.12 Georgia,serif;letter-spacing:-.7px;margin:9px 0 12px}h2{font-size:19px;line-height:1.35}h3{font-size:16px}p{max-width:84ch;color:var(--muted)}.intro{padding:29px 0 23px}.intro p{max-width:92ch}.grid{display:grid;grid-template-columns:295px minmax(0,1fr);gap:22px;align-items:start}
+aside,article{background:white;border:1px solid var(--line);border-radius:8px;padding:22px}aside{padding:20px}input{width:100%;margin:12px 0 2px;accent-color:var(--p);cursor:pointer}label{display:block;font-size:14px;font-weight:600;margin:21px 0 13px}output{color:var(--p);font-weight:700}label .across{gap:4px}aside button{padding:4px 11px;font-size:13px}.advice{background:var(--tint);padding:19px 23px;border-left:4px solid var(--p);margin-bottom:16px;border-radius:0 6px 6px 0}
+.advice h2{color:var(--p);font-weight:600;font-size:21px;margin:4px 0 7px}.advice p{font-size:15px;color:var(--ink)}.numbers{margin:0 0 20px;align-items:start;gap:15px}.numbers div{flex:1}.numbers span{display:block;color:var(--muted);font-size:14px}.numbers strong{font:clamp(23px,2.4vw,32px) Georgia,serif;display:block;margin-top:3px}.numbers div+div{border-left:1px solid var(--line);padding-left:22px}
+figure{margin:0;border-top:1px solid var(--line);padding:16px 0 0}figure svg{width:100%;display:block;overflow:visible}.key{justify-content:flex-start;font-size:13px;margin:5px 0 0;color:var(--muted);gap:18px}.key b:before{content:"";display:inline-block;width:25px;height:3px;margin:0 7px 3px 0;background:var(--p)}.key b+ b:before{height:0;border-top:2px dashed var(--alt);background:none}
+section{margin:24px 0}section h2{margin-bottom:10px}.scroll{overflow:auto}table{width:100%;border-collapse:collapse;font-size:14px;text-align:right}td,th{padding:10px 12px;border-bottom:1px solid var(--line)}tr>*:first-child{text-align:left}th{color:var(--muted);font-size:13px}tr.best{background:var(--tint);font-weight:600}details{border-top:1px solid var(--line);padding:16px 0}summary{cursor:pointer;font-weight:600}details p{margin:10px 0;max-width:95ch}.bottom{border-top:1px solid var(--line);padding:20px 0 35px;margin-top:5px}
+@media(max-width:850px){.grid{grid-template-columns:minmax(0,1fr)}aside form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}aside label{margin:10px 0}.numbers div+div{padding-left:10px}header{gap:14px}nav{gap:6px}button{padding:8px 10px}}
+@media(max-width:550px){.grid{gap:12px}aside,article,.advice{padding:15px}.numbers{gap:10px}.numbers span{font-size:12px}.numbers strong{font-size:19px}input{margin-top:7px}.intro{padding:19px 0 16px}.name{font-size:21px}.across .k{font-size:10px}label{font-size:13px}nav button{font-size:13px}.sub{font-size:13px}.advice h2{font-size:18px}.advice p{font-size:14px}th,td{font-size:12px;white-space:nowrap}body{font-size:15px}figure svg text{font-size:16px}}
+@media print{body{background:white;font-size:11px}nav,button,details:not([open]){display:none}.grid{grid-template-columns:26% auto}.advice,aside,article{padding:12px}header{padding:0 0 10px}h1{font-size:29px}.intro{padding:14px 0}section,article,.advice,table{break-inside:avoid}label{margin-top:12px}input{display:none}.numbers strong{font-size:22px}td,th{font-size:11px}}
+</style></head>
+<body><main><header><div class="across"><div class="name">Sina Tabar</div><div class="sub">Commercial analytics</div></div><nav aria-label="Work samples"><button id="risk" aria-pressed="true">01 &nbsp; Renewal risk</button><button id="offer" aria-pressed="false">02 &nbsp; Offer targeting</button></nav><span class="k">Synthetic data</span></header>
+<div id="intro" class="intro"></div><div class="grid"><aside><div class="across"><h2 id="controlTitle">Assumptions</h2><button id="reset">Reset</button></div><form id="controls"></form><p id="guide" class="sub"></p></aside><div><div id="advice" class="advice" aria-live="polite"></div><article><div id="numbers" class="numbers"></div><figure id="chart"></figure></article></div></div>
+<section><h2 id="tabletitle"></h2><div class="scroll" id="compare"></div></section><div id="audit"></div>
+<div class="bottom across"><span class="sub">AI-assisted work samples &nbsp; / &nbsp; Synthetic scenarios</span><span class="sub">Sina Tabar</span></div></main>
+<script>
+// Fictional quarter-end renewals. All probabilities and effects are assumptions.
+const RenewalModel = (() => {
+  const signed = 120000;
+  const accounts = Object.freeze([
+    {id: 'A', name: 'Alderwick', amount: 95000, normal: .75, stress: .30, lift: .20, slots: 2},
+    {id: 'B', name: 'Briarford', amount: 60000, normal: .70, stress: .40, lift: .25, slots: 1},
+    {id: 'C', name: 'Cedarley',  amount: 45000, normal: .90, stress: .65, lift: .05, slots: 2},
+    {id: 'D', name: 'Dunmere',   amount: 40000, normal: .55, stress: .30, lift: .30, slots: 1},
+    {id: 'E', name: 'Elmstead',  amount: 35000, normal: .60, stress: .20, lift: .30, slots: 1},
+    {id: 'F', name: 'Fernwell',  amount: 30000, normal: .75, stress: .25, lift: .20, slots: 2},
+    {id: 'G', name: 'Glenwick',  amount: 25000, normal: .85, stress: .50, lift: .10, slots: 1},
+    {id: 'H', name: 'Hazelmarsh', amount: 20000, normal: .90, stress: .55, lift: .05, slots: 2},
+    {id: 'I', name: 'Ivybrook',  amount: 15000, normal: .90, stress: .45, lift: .05, slots: 2},
+    {id: 'J', name: 'Juneford',  amount: 15000, normal: .85, stress: .40, lift: .10, slots: 2}
+  ].map(Object.freeze));
+  const unit = 5000;
+  const size = 1 + accounts.reduce((sum, a) => sum + a.amount / unit, 0);
+
+  // Conditional on a single shared state, each account signs in full or slips.
+  // Descending iteration keeps an account from contributing more than once.
+  function distribution(mask, state, efficacy) {
+    const mass = new Float64Array(size);
+    mass[0] = 1;
+    let last = 0;
+    accounts.forEach((a, i) => {
+      const effect = (mask & (1 << i)) ? a.lift * efficacy : 0;
+      const close = Math.min(1, a[state] + effect);
+      const step = a.amount / unit;
+      for (let j = last; j >= 0; j--) {
+        mass[j + step] += mass[j] * close;
+        mass[j] *= 1 - close;
+      }
+      last += step;
+    });
+    return mass;
+  }
+
+  function evaluate(mask, used, stress, target, efficacy) {
+    const normal = distribution(mask, 'normal', efficacy);
+    const delay = distribution(mask, 'stress', efficacy);
+    const pmf = [];
+    let mean = 0, hit = 0;
+    // Mix whole distributions. Mixing account probabilities first would
+    // erase the common procurement risk and understate exposure in the tail.
+    for (let i = 0; i < size; i++) {
+      const probability = (1 - stress) * normal[i] + stress * delay[i];
+      if (!probability) continue;
+      const amount = signed + unit * i;
+      pmf.push([amount, probability]);
+      mean += probability * amount;
+      if (amount >= target) hit += probability;
+    }
+    function quantile(q) {
+      let cumulative = 0;
+      for (const [amount, probability] of pmf) {
+        cumulative += probability;
+        if (cumulative + 1e-14 >= q) return amount;
+      }
+      return pmf[pmf.length - 1][0];
+    }
+    const ids = accounts.filter((a, i) => mask & (1 << i)).map(a => a.id);
+    return {
+      ids, mean: Math.round(mean * 1e8) / 1e8, hit: target <= pmf[0][0] ? 1 : Math.min(1, hit),
+      p10: quantile(.1), p50: quantile(.5), p90: quantile(.9), pmf, used
+    };
+  }
+
+  // The penalty is a fixed euro cost incurred once if the quarter misses
+  // target, regardless of shortfall. It changes the decision, not the PMF.
+  // Default frontier: B+D+E at EUR 400,175 and A+B at EUR 396,675.
+  // Break-even miss cost = 3500 / (0.68167998333 - 0.63932317077)
+  //                       = EUR 82,631.34. At indifference prefer A+B.
+  function run({stress = .3, target = 380000, slots = 3, efficacy = 1, penalty = 0} = {}) {
+    if (!Number.isFinite(stress) || stress < 0 || stress > 1)
+      throw new RangeError('Stress probability must be between 0 and 1.');
+    if (!Number.isFinite(target) || target < 0)
+      throw new RangeError('Target must be a nonnegative amount in euros.');
+    if (!Number.isInteger(slots) || slots < 0)
+      throw new RangeError('Slots must be a nonnegative integer.');
+    if (!Number.isFinite(efficacy) || efficacy < 0)
+      throw new RangeError('Efficacy must be a nonnegative multiplier.');
+    if (!Number.isFinite(penalty) || penalty < 0)
+      throw new RangeError('Penalty must be a nonnegative amount in euros.');
+
+    const baseline = evaluate(0, 0, stress, target, efficacy);
+    const policies = [baseline];
+    const eps = 1e-12;
+    // Choose the accounts before learning which state occurs. Each subset
+    // is assessed once, including no action. Break exact ties by lower cost.
+    for (let mask = 1; mask < (1 << accounts.length); mask++) {
+      let used = 0;
+      for (let i = 0; i < accounts.length && used <= slots; i++) {
+        if (mask & (1 << i)) used += accounts[i].slots;
+      }
+      if (used > slots) continue;
+      policies.push(evaluate(mask, used, stress, target, efficacy));
+    }
+
+    // Keep distinct portfolios that tie on both criteria. For the selected
+    // policies, prefer fewer slots if both mean and hit are identical.
+    const frontier = policies.filter(p => !policies.some(q =>
+      q.mean >= p.mean && q.hit >= p.hit - eps &&
+      (q.mean > p.mean || q.hit > p.hit + eps)
+    )).sort((a, b) => b.mean - a.mean || a.used - b.used);
+    const expected = frontier[0];
+    let optimal = expected, balanced = expected;
+    for (const p of frontier) {
+      if (p.hit > optimal.hit + eps) optimal = p;
+      // Difference of mean - penalty * (1 - hit), avoiding cancellation
+      // between the large costs common to both portfolios.
+      const gap = p.hit - balanced.hit;
+      const gain = p.mean - balanced.mean + penalty * gap;
+      const tolerance = 1e-8 + eps * penalty;
+      if (gain > tolerance || (Math.abs(gain) <= tolerance && gap > eps))
+        balanced = p;
+    }
+    return {baseline, optimal, expected, balanced, frontier, count: policies.length};
+  }
+  return Object.freeze({accounts, signed, run});
+})();
+
+const test={"synthetic": true, "seed": 20261217, "train_n": 80000, "test_n": 40000, "horizon_days": 30, "margin_control": 18.0, "margin_offer": 13.0, "offer_cost": 5.0, "default_coverage": 0.5329, "policies": {"none": {"rule": "No offer", "targeted": 0, "fraction": 0.0, "mean_eur": 3.349961441914209, "delta_eur": 0.0, "ci95": [0.0, 0.0]}, "blanket": {"rule": "Offer to every eligible buyer", "targeted": 40000, "fraction": 1.0, "mean_eur": 3.470347259593025, "delta_eur": 0.12038581767881644, "ci95": [0.0028001559291794126, 0.23797147942845348]}, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 21281, "fraction": 0.532025, "mean_eur": 3.2193797177601695, "delta_eur": -0.13058172415403907, "ci95": [-0.23129501670446417, -0.02986843160361395]}, "net": {"rule": "Offer if 13 p1 - 18 p0 > 0", "targeted": 21456, "fraction": 0.5364, "mean_eur": 4.051003114443688, "delta_eur": 0.7010416725294791, "ci95": [0.6204770035942275, 0.7816063414647307]}}, "net_vs_propensity": {"delta_eur": 0.8316233966835181, "ci95": [0.7381539837638784, 0.9250928096031579]}, "curve": [{"coverage": 0.0, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 0, "fraction": 0.0, "mean_eur": 3.349961441914209, "delta_eur": 0.0, "ci95": [0.0, 0.0]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 0, "fraction": 0.0, "mean_eur": 3.349961441914209, "delta_eur": 0.0, "ci95": [0.0, 0.0]}, "net_vs_propensity": {"delta_eur": 0.0, "ci95": [0.0, 0.0]}}, {"coverage": 0.05, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 2018, "fraction": 0.05045, "mean_eur": 3.180534975597614, "delta_eur": -0.169426466316595, "ci95": [-0.20427068934332596, -0.13458224328986404]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 2067, "fraction": 0.051675, "mean_eur": 3.5313696273103865, "delta_eur": 0.18140818539617767, "ci95": [0.1522662136245469, 0.21055015716780845]}, "net_vs_propensity": {"delta_eur": 0.3508346517127726, "ci95": [0.30547529963585685, 0.3961940037896884]}}, {"coverage": 0.1, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 3990, "fraction": 0.09975, "mean_eur": 3.1059790384016366, "delta_eur": -0.243982403512572, "ci95": [-0.29277569641791806, -0.19518911060722594]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 4029, "fraction": 0.100725, "mean_eur": 3.6488716396527465, "delta_eur": 0.298910197738538, "ci95": [0.2586343400073824, 0.3391860554696936]}, "net_vs_propensity": {"delta_eur": 0.5428926012511099, "ci95": [0.4797346869112986, 0.6060505155909213]}}, {"coverage": 0.15, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 5963, "fraction": 0.149075, "mean_eur": 3.057725690546356, "delta_eur": -0.29223575136785307, "ci95": [-0.3514091259837459, -0.23306237675196023]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 6057, "fraction": 0.151425, "mean_eur": 3.752285027600727, "delta_eur": 0.4023235856865193, "ci95": [0.3535906222217789, 0.45105654915125976]}, "net_vs_propensity": {"delta_eur": 0.6945593370543722, "ci95": [0.6189067784346077, 0.7702118956741367]}}, {"coverage": 0.2, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 7940, "fraction": 0.1985, "mean_eur": 3.0477945706183935, "delta_eur": -0.302166871295815, "ci95": [-0.3694947823121879, -0.23483896027944207]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 7999, "fraction": 0.199975, "mean_eur": 3.8204975965211596, "delta_eur": 0.47053615460695075, "ci95": [0.41541997026556327, 0.5256523389483383]}, "net_vs_propensity": {"delta_eur": 0.7727030259027657, "ci95": [0.6896745588621277, 0.8557314929434038]}}, {"coverage": 0.25, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 9965, "fraction": 0.249125, "mean_eur": 3.0210072400924206, "delta_eur": -0.3289542018217881, "ci95": [-0.40331579066007306, -0.2545926129835031]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 9911, "fraction": 0.247775, "mean_eur": 3.873995265713257, "delta_eur": 0.5240338237990488, "ci95": [0.4641991759222132, 0.5838684716758844]}, "net_vs_propensity": {"delta_eur": 0.852988025620837, "ci95": [0.7633944706563667, 0.9425815805853073]}}, {"coverage": 0.3, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 11908, "fraction": 0.2977, "mean_eur": 3.03214550656623, "delta_eur": -0.31781593534797825, "ci95": [-0.39794818466622484, -0.23768368602973164]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 11896, "fraction": 0.2974, "mean_eur": 3.9302655476577786, "delta_eur": 0.5803041057435697, "ci95": [0.5146878290578379, 0.6459203824293015]}, "net_vs_propensity": {"delta_eur": 0.8981200410915481, "ci95": [0.8042218433653411, 0.9920182388177551]}}, {"coverage": 0.35, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 13926, "fraction": 0.34815, "mean_eur": 3.0418670059811137, "delta_eur": -0.3080944359330946, "ci95": [-0.39341708296432737, -0.22277178890186183]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 13895, "fraction": 0.347375, "mean_eur": 3.989526288000809, "delta_eur": 0.6395648460866008, "ci95": [0.5703735167720109, 0.7087561754011907]}, "net_vs_propensity": {"delta_eur": 0.9476592820196954, "ci95": [0.8514501598287807, 1.0438684042106101]}}, {"coverage": 0.4, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 15874, "fraction": 0.39685, "mean_eur": 3.0860160801381067, "delta_eur": -0.26394536177610206, "ci95": [-0.35390885919342663, -0.1739818643587775]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 15973, "fraction": 0.399325, "mean_eur": 4.016979835486968, "delta_eur": 0.6670183935727592, "ci95": [0.5949185806015654, 0.7391182065439529]}, "net_vs_propensity": {"delta_eur": 0.9309637553488613, "ci95": [0.8355064460592813, 1.0264210646384413]}}, {"coverage": 0.45, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 17902, "fraction": 0.44755, "mean_eur": 3.1114877830589895, "delta_eur": -0.23847365885521876, "ci95": [-0.3326448819195003, -0.1443024357909372]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 18010, "fraction": 0.45025, "mean_eur": 4.01146271834741, "delta_eur": 0.6615012764332018, "ci95": [0.5852241153137558, 0.7377784375526477]}, "net_vs_propensity": {"delta_eur": 0.8999749352884207, "ci95": [0.7996923679260118, 1.0002575026508294]}}, {"coverage": 0.5, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 19987, "fraction": 0.499675, "mean_eur": 3.1904517227491893, "delta_eur": -0.15950971916501946, "ci95": [-0.2578289169962299, -0.06119052133380906]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 20056, "fraction": 0.5014, "mean_eur": 4.029638602859058, "delta_eur": 0.6796771609448502, "ci95": [0.6009024347257464, 0.758451887163954]}, "net_vs_propensity": {"delta_eur": 0.8391868801098697, "ci95": [0.7422772973630722, 0.9360964628566673]}}, {"coverage": 0.55, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 21940, "fraction": 0.5485, "mean_eur": 3.232805604646484, "delta_eur": -0.11715583726772438, "ci95": [-0.21902404756146976, -0.015287626973979021]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 22132, "fraction": 0.5533, "mean_eur": 4.053339053087351, "delta_eur": 0.7033776111731427, "ci95": [0.6216806130706027, 0.7850746092756826]}, "net_vs_propensity": {"delta_eur": 0.820533448440867, "ci95": [0.7291787388060454, 0.9118881580756885]}}, {"coverage": 0.6, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 23873, "fraction": 0.596825, "mean_eur": 3.205905849255388, "delta_eur": -0.14405559265882062, "ci95": [-0.24875214599605566, -0.03935903932158556]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 24225, "fraction": 0.605625, "mean_eur": 4.015026862954728, "delta_eur": 0.6650654210405197, "ci95": [0.5811582005619517, 0.7489726415190877]}, "net_vs_propensity": {"delta_eur": 0.8091210136993402, "ci95": [0.7161611160228708, 0.9020809113758096]}}, {"coverage": 0.65, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 25903, "fraction": 0.647575, "mean_eur": 3.3161898127301668, "delta_eur": -0.03377162918404123, "ci95": [-0.14152116435771595, 0.0739779059896335]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 26142, "fraction": 0.65355, "mean_eur": 3.9807463557798415, "delta_eur": 0.6307849138656328, "ci95": [0.5448245289321851, 0.7167452987990806]}, "net_vs_propensity": {"delta_eur": 0.664556543049674, "ci95": [0.5723800593322368, 0.7567330267671113]}}, {"coverage": 0.7, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 27900, "fraction": 0.6975, "mean_eur": 3.3884980438007246, "delta_eur": 0.03853660188651576, "ci95": [-0.07175178150475456, 0.14882498527778606]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 28140, "fraction": 0.7035, "mean_eur": 3.9475016396975304, "delta_eur": 0.597540197783322, "ci95": [0.5076614069087169, 0.6874189886579272]}, "net_vs_propensity": {"delta_eur": 0.5590035958968063, "ci95": [0.4736367963705652, 0.6443703954230473]}}, {"coverage": 0.75, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 29945, "fraction": 0.748625, "mean_eur": 3.430086444767637, "delta_eur": 0.08012500285342848, "ci95": [-0.03229419902661934, 0.1925442047334763]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 30095, "fraction": 0.752375, "mean_eur": 3.935036547696798, "delta_eur": 0.5850751057825891, "ci95": [0.491672815026737, 0.6784773965384413]}, "net_vs_propensity": {"delta_eur": 0.5049501029291606, "ci95": [0.4259848246418977, 0.5839153812164236]}}, {"coverage": 0.8, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 31886, "fraction": 0.79715, "mean_eur": 3.435064636576215, "delta_eur": 0.08510319466200672, "ci95": [-0.029072898586296678, 0.19927928791031013]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 32022, "fraction": 0.80055, "mean_eur": 3.916215620514068, "delta_eur": 0.566254178599859, "ci95": [0.4688706045005052, 0.6636377526992129]}, "net_vs_propensity": {"delta_eur": 0.4811509839378523, "ci95": [0.40986216838857314, 0.5524397994871314]}}, {"coverage": 0.85, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 33935, "fraction": 0.848375, "mean_eur": 3.4455235561782165, "delta_eur": 0.09556211426400854, "ci95": [-0.019839712753267333, 0.21096394128128443]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 33971, "fraction": 0.849275, "mean_eur": 3.8649657060961182, "delta_eur": 0.51500426418191, "ci95": [0.41315002929478356, 0.6168584990690366]}, "net_vs_propensity": {"delta_eur": 0.4194421499179014, "ci95": [0.35682867744394575, 0.48205562239185706]}}, {"coverage": 0.9, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 35842, "fraction": 0.89605, "mean_eur": 3.4790716151577015, "delta_eur": 0.12911017324349308, "ci95": [0.012494273963831404, 0.24572607252315476]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 35987, "fraction": 0.899675, "mean_eur": 3.7934836856153122, "delta_eur": 0.4435222437011037, "ci95": [0.33666409046616447, 0.5503803969360429]}, "net_vs_propensity": {"delta_eur": 0.31441207045761066, "ci95": [0.2633470165948605, 0.36547712432036084]}}, {"coverage": 0.95, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 37960, "fraction": 0.949, "mean_eur": 3.463736388287752, "delta_eur": 0.11377494637354339, "ci95": [-0.0033876254705285658, 0.23093751821761535]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 37952, "fraction": 0.9488, "mean_eur": 3.664365859201814, "delta_eur": 0.3144044172876053, "ci95": [0.20229314775532792, 0.4265156868198827]}, "net_vs_propensity": {"delta_eur": 0.20062947091406194, "ci95": [0.1639558835984533, 0.23730305822967057]}}, {"coverage": 1.0, "propensity": {"rule": "Rank by predicted repeat purchase without offer", "targeted": 40000, "fraction": 1.0, "mean_eur": 3.470347259593025, "delta_eur": 0.12038581767881644, "ci95": [0.0028001559291794126, 0.23797147942845348]}, "net": {"rule": "Rank by predicted incremental contribution", "targeted": 40000, "fraction": 1.0, "mean_eur": 3.470347259593025, "delta_eur": 0.12038581767881644, "ci95": [0.0028001559291794126, 0.23797147942845348]}, "net_vs_propensity": {"delta_eur": 0.0, "ci95": [0.0, 0.0]}}], "diagnostics": {"control": {"train_n": 39987, "test_n": 19856, "observed_rate": 0.18694601128122482, "predicted_rate": 0.19179544619947925, "brier": 0.13111829637992709, "constant_brier": 0.15202389209723888}, "offer": {"train_n": 40013, "test_n": 20144, "observed_rate": 0.2664316918189039, "predicted_rate": 0.26454075579222586, "brier": 0.16736595140852442, "constant_brier": 0.1954470399026675}}};
+const el=id=>document.getElementById(id), write=(id,v)=>{el(id).innerHTML=v};
+const money=(n,d=0)=>(n<0?'−':'')+'€'+Math.abs(n).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d}), pct=n=>(100*n).toFixed(1)+'%', k=n=>'€'+(n/1000).toFixed(0)+'k';
+const table=(heads,rows)=>'<table><thead><tr>'+heads.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([ok,...cells])=>'<tr'+(ok?' class="best"':'')+'>'+cells.map((v,i)=>i?'<td>'+v+'</td>':'<th scope="row">'+v+'</th>').join('')+'</tr>').join('')+'</tbody></table>';
+function knobs(arr,fn){write('controls',arr.map(([id,n,min,max,step,v])=>'<label for="'+id+'"><span class="across">'+n+'<output id="o'+id+'" for="'+id+'"></output></span><input id="'+id+'" type="range" min="'+min+'" max="'+max+'" step="'+step+'" value="'+v+'"></label>').join(''));
+ function update(){const pars={};arr.forEach(([id,n,min,max,step,v,fmt])=>{pars[id]=Number(el(id).value);el('o'+id).value=fmt(pars[id]);el(id).setAttribute('aria-valuetext',fmt(pars[id]))});fn(pars)}
+ el('controls').oninput=update;el('reset').onclick=()=>{el('controls').reset();update()};update()}
+function stats(a){write('numbers',a.map(([name,v])=>'<div><span>'+name+'</span><strong>'+v+'</strong></div>').join(''))}
+function plot(title,vals,xt,yt,xf,yf,marker,key,foot){
+ const small=innerWidth<620,w=small?470:720,h=small?262:228,left=small?82:59,top=17,right=w-30,bottom=h-38;
+ const X=v=>left+(v-xt[0])/(xt.at(-1)-xt[0])*(right-left),Y=v=>bottom-(v-yt[0])/(yt.at(-1)-yt[0])*(bottom-top);
+ let svg='<svg aria-label="'+title+'" role="img" viewBox="0 0 '+w+' '+h+'"><g font-size="13" fill="var(--muted)">';
+ for(const y of yt)svg+='<path stroke="var(--line)" d="M'+left+' '+Y(y)+'H'+right+'"/><text x="'+(left-11)+'" y="'+(Y(y)+5)+'" text-anchor="end">'+yf(y)+'</text>';
+ for(const x of xt)svg+='<text x="'+X(x)+'" y="'+(bottom+25)+'" text-anchor="middle">'+xf(x)+'</text>';
+ svg+='<path stroke="var(--muted)" stroke-dasharray="3,4" d="M'+X(marker)+' '+top+'V'+bottom+'"/>';
+ for(let i=1;i>=0;i--){let a=vals[i],color=i?'var(--alt)':'var(--p)';svg+='<path d="M'+a.map(([x,y])=>X(x)+','+Y(y)).join(' L')+'" stroke="'+color+'" stroke-width="'+(i?2.3:3.2)+'" fill="none" '+(i?'stroke-dasharray="7 5"':'')+'/>';let v=a.find(([x])=>Math.abs(x-marker)<1e-8);if(v)svg+='<circle cx="'+X(v[0])+'" cy="'+Y(v[1])+'" r="5" stroke="white" stroke-width="1.5" fill="'+color+'"/>'}
+ write('chart','<h3>'+title+'</h3><div class="key"><b>'+key[0]+'</b><b>'+key[1]+'</b></div>'+svg+'</g></svg><figcaption class="sub">'+foot+'</figcaption>')}
+function names(p){return RenewalModel.accounts.filter(a=>p.ids.includes(a.id)).map(a=>a.name).join(', ')||'No outreach'}
+function compareRisk(x){
+ const r=RenewalModel.run(x),o=r.balanced,net=p=>p.mean-x.penalty*(1-p.hit);
+ const target=r.optimal,ev=r.expected,gap=target.hit-ev.hit;
+ const crossover=gap>1e-10?(ev.mean-target.mean)/gap:Infinity;
+ let reason='The same allocation maximises expected contract value and the probability of reaching the target.';
+ if(gap>1e-10)reason='The value and probability strategies break even at a missed-target cost of '+money(crossover)+'. '+(r.frontier.length>2?'The optimiser also tests intermediate strategies.':'');
+ if(!o.ids.length)reason='There is no benefit from additional outreach under these assumptions.';
+ write('advice','<span class="k">Recommended allocation &nbsp; / &nbsp; '+r.count+' feasible plans</span><h2>'+names(o)+'</h2><p>'+reason+' This plan uses '+o.used+' of '+x.slots+' slots.</p>');
+ stats([['Expected renewals',money(o.mean)],['Chance of target',pct(o.hit)],['After expected penalty',money(net(o))]]);
+ const survival=p=>{let out=[];for(let a=120000;a<=500000;a+=5000){let prob=p.pmf.reduce((v,[u,w])=>v+(u>=a?w:0),0);if(out.length)out.push([a-4999.95,prob]);out.push([a,prob])}return out};
+ plot('Chance of securing at least the amount shown',[survival(o),survival(r.baseline)],[120000,200000,300000,400000,500000],[0,.25,.5,.75,1],k,n=>Math.round(100*n)+'%',x.target,['Selected plan','No outreach'],'The dotted line marks '+money(x.target)+'. The middle 80% of modeled outcomes lie between '+money(o.p10)+' and '+money(o.p90)+' for the selected plan, before any penalty.');
+ write('tabletitle','How the objective changes the decision');
+ write('compare',table(['Objective','Accounts','Mean','Hit target','Expected penalty','Net value'],[['No outreach',r.baseline],['Maximise renewals',ev],['Protect the target',target],['Include missed-target cost',o]].map(([n,p],i)=>[i===3,n,names(p),money(p.mean),pct(p.hit),money(x.penalty*(1-p.hit)),money(net(p))])));
+ const was=el('assumptions')?.open;
+ write('audit','<details id="assumptions" '+(was?'open':'')+'><summary>Inspect all ten contracts and assumed effects</summary><p>The portfolio includes €120,000 already signed. The remaining €380,000 is below. Green rows receive outreach. A slot is one block of staff time. The assumed increase in probability is multiplied by the effectiveness setting and capped so the final probability is at most 100%.</p><div class="scroll">'+table(['Municipality','Due','Normal','Delay','Full uplift','Slots'],RenewalModel.accounts.map(a=>[o.ids.includes(a.id),a.name,money(a.amount),pct(a.normal),pct(a.stress),Math.round(100*a.lift)+' pp',a.slots]))+'</div></details><details><summary>Method, controls and limits</summary><p>All ten municipalities share one procurement climate. Within each climate, contract outcomes are independent. Exact convolution gives a distribution for each climate, then the model mixes the distributions. This preserves the shared risk of delay. Every feasible allocation is scored before the climate is known.</p><p>Net value equals expected signed contract value less the fixed cost times the probability of missing the target. Staff time is a hard limit. Values are hypothetical, exclude delivery costs and do not represent recognised revenue. Outreach effects require a controlled trial. Confirm any penalty with Finance. No contract or customer record is changed.</p></details>');
+}
+function compareOffer(x){
+ const fixed=x.choice===11, pt=fixed?{coverage:test.default_coverage,...test.policies,net_vs_propensity:test.net_vs_propensity}:test.curve[x.choice<11?x.choice:x.choice-1],chosen=pt.net,c=pt.propensity,delta=pt.net_vs_propensity;
+ const ci=p=>p.ci95.map(n=>money(n,3)).join(' to ');
+ write('advice','<span class="k">'+(fixed?'Rule fixed before evaluation':'Coverage sensitivity check')+'</span><h2>'+(pt.coverage===1?'Everyone receives the discount':pt.coverage===0?'No discounts issued':money(delta.delta_eur,2)+' more per eligible buyer than propensity targeting')+'</h2><p>'+(pt.coverage===0||pt.coverage===1?'At this limit, the two rankings produce the same policy.':('At similar planned coverage, targeting incremental contribution reaches '+pct(chosen.fraction)+' of buyers. The paired 95% interval for its advantage over targeting likely buyers is '+ci(delta)+'.'))+'</p>');
+ stats([['Per eligible buyer',money(chosen.mean_eur,2)],['Gain vs no offer',money(chosen.delta_eur,2)],['Buyers targeted',chosen.targeted.toLocaleString('en-US')]]);
+ let curve=[...test.curve,{coverage:test.default_coverage,...test.policies}].sort((a,b)=>a.coverage-b.coverage);
+ plot('Change in contribution per eligible buyer vs no offer',['net','propensity'].map(n=>curve.map(a=>[a.coverage,a[n].delta_eur])),[0,.25,.5,.75,1],[-.4,-.2,0,.2,.4,.6,.8],n=>Math.round(n*100)+'%',n=>money(n,2),pt.coverage,['Incremental contribution','Purchase propensity'],'Horizontal axis shows planned coverage. Thresholds come from training data. The dotted line marks the selected rule. All results are simulated.');
+ write('tabletitle','Estimated 30-day contribution on 40,000 held-out buyers');
+ write('compare',table(['Offer rule','Targeted','Mean per buyer','Gain vs no offer','95% interval for gain'],[['No offer',test.policies.none],['Everyone',test.policies.blanket],['Most likely to reorder',c],['Highest incremental contribution',chosen]].map(([label,p],i)=>[i===3,label,pct(p.fraction),money(p.mean_eur,3),money(p.delta_eur,3),i===0?'Reference':ci(p)])));
+}
+function draw(offer){
+ document.body.classList.toggle('warm',offer);el('offer').setAttribute('aria-pressed',offer);el('risk').setAttribute('aria-pressed',!offer);
+ write('controlTitle',offer?'Offer coverage':'Assumptions');
+ if(!offer){
+ write('intro','<div class="k">01 &nbsp; / &nbsp; Finance and revenue operations</div><h1>Which renewals deserve the team’s time?</h1><p>Ten municipalities have contracts pending. A procurement delay could affect all ten at once. Allocate limited staff time to maximise expected signed value after the cost of missing the quarterly target.</p>');
+ write('guide','The cost is paid once if renewals fall below the target. Effectiveness scales the assumed impact of outreach. Set either to zero to test how much the plan depends on it.');
+ knobs([['penalty','Cost of missing target',0,200000,1000,100000,n=>money(n)],['target','Quarterly target',200000,500000,5000,380000,n=>money(n)],['slots','Available slots',0,8,1,3,n=>n],['stress','Delay probability',0,1,.05,.3,n=>pct(n)],['efficacy','Effectiveness',0,1.5,.05,1,n=>pct(n)]],compareRisk)
+ }else{
+ write('intro','<div class="k">02 &nbsp; / &nbsp; Marketing measurement</div><h1>Who should receive €5 off a second order?</h1><p>Start with first-time fragrance buyers who have yet to reorder after seven days. The challenge is to change buying behaviour without discounting purchases that would have happened anyway.</p>');
+ write('guide','Start with the preselected rule. Move the slider to explore budgets from 0% to 100%. Reset restores the rule that offers a discount only when predicted extra contribution is positive.');
+ write('audit','<details><summary>What the two models learned</summary><p>We trained separate ridge logistic regressions on the two arms of a synthetic randomised study with 80,000 training buyers. Inputs are product views, sale-page views, prior discount use and saved fragrances. Only pre-offer data enter the model. The two predicted probabilities are P(reorder | offer) and P(reorder | no offer).</p><p>With €18 contribution before discount, the score is €13 × P(reorder | offer) − €18 × P(reorder | no offer). A customer moving from 40% to 50% is more likely to buy but costs an expected €0.70 in lost contribution.</p></details><details><summary>How to read the uncertainty</summary><p>We froze the targeting rule before evaluating it on 40,000 new buyers. The doubly robust estimator combines outcome predictions with a correction from each randomised observation. Intervals use paired differences per buyer. They are pointwise, conditional on the trained model. Selecting the best point after reviewing the chart would require fresh validation.</p><p>These are simulated orders. Before launch, test the fixed policy in a fresh randomised holdout and account for returns, costs, redemption, communication preferences and longer-term purchasing.</p></details>');
+ knobs([['choice','Planned share',0,21,1,11,n=>n===11?'Auto · '+pct(test.default_coverage):pct(test.curve[n<11?n:n-1].coverage)]],compareOffer);
+ el('controls').insertAdjacentHTML('beforeend','<div style="border-top:1px solid var(--line);margin:14px 0;padding-top:14px"><h3>Experiment design</h3><div class="across sub">Training buyers <b>80,000</b></div><div class="across sub">Evaluation buyers <b>40,000</b></div><div class="across sub">Contribution at full price <b>€18</b></div><div class="across sub">With discount <b>€13</b></div></div>')
+ }
+}
+el('risk').onclick=()=>draw(false);el('offer').onclick=()=>draw(true);draw(location.hash==='#offer');
+</script></body></html>

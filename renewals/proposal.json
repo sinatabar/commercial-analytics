@@ -1,0 +1,17 @@
+{
+  "action": "recommend_for_review",
+  "version": "demo-1",
+  "asOf": "2026-12-17",
+  "inputs": {
+    "stress": 0.3,
+    "target": 380000,
+    "slots": 3,
+    "efficacy": 1,
+    "penalty": 100000
+  },
+  "source": "result.balanced",
+  "ids": ["A", "B"],
+  "meanEUR": 396675,
+  "hit": 0.68168,
+  "adjustedEUR": 364843
+}

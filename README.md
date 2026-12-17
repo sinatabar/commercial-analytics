@@ -1,6 +1,8 @@
 # Commercial analytics | Sina Tabar
 
-Two decisions, one [interactive dashboard](index.html). All contracts, buyers and outcomes are synthetic.
+**[Open the interactive dashboard](https://sinatabar.github.io/commercial-analytics/)** · [Offer targeting](https://sinatabar.github.io/commercial-analytics/#offer)
+
+Two commercial decisions. All contracts, buyers and outcomes are synthetic.
 
 **Try it locally.** Download [index.html](index.html) and open it in a browser. The file contains both studies, works offline and needs no installation. The renewal model recalculates as you change the assumptions. The offer study displays results from an independent evaluation sample.
 
